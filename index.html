@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EstudaSemia | Acadêmico</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- MENU LATERAL -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <span class="logo-icon">⚛</span>
+                 <h2>Estuda<span>Semia</span></h2>
+            </div>
+
+            <nav class="menu">
+
+                <a href="#inicio" class="menu-item active">
+                    <span>⌂</span> Início
+                </a>
+
+                <a href="#materiais" class="menu-item">
+                    <span>▤</span> Materiais
+                </a>
+
+                <a href="#disciplinas" class="menu-item">
+                    <span>⊞</span> Disciplinas
+                </a>
+
+                <a href="#adicionar" class="menu-item">
+                    <span>⊕</span> Adicionar Material
+                </a>
+
+                <a href="#meus-materiais" class="menu-item">
+                    <span>▣</span> Meus Materiais
+                </a>
+
+                <a href="#sobre" class="menu-item">
+                    <span>ⓘ</span> Sobre
+                </a>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                <span>✦</span>
+                <p>Estude hoje,<br>conquiste amanhã.</p>
+                <span>♡</span>
+            </div>
+
+        </aside>
+
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <main class="main-content">
+
+            <!-- BARRA SUPERIOR -->
+            <header class="topbar">
+
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input type="text" id="pesquisa"
+                        placeholder="Pesquise por materiais, disciplinas...">
+                </div>
+
+                <div class="top-actions">
+                    <button id="themeButton" title="Alternar tema">☀</button>
+                    <div class="profile">●</div>
+                </div>
+
+            </header>
+
+
+            <!-- BANNER -->
+            <section class="hero" id="inicio">
+
+                <div class="hero-text">
+
+                    <h1>
+                        Bem-vindo ao seu<br>
+                        <span> EstudaSemia!</span>
+                    </h1>
+
+                    <p>
+                        Aqui você encontra materiais, resumos e conteúdos
+                        para facilitar seus estudos e ir ainda mais longe.
+                    </p>
+
+                    <a href="#materiais" class="explore-button">
+                        ▤ Explorar Materiais →
+                    </a>
+
+                </div>
+
+                <div class="hero-image">
+                    🧬
+                </div>
+
+            </section>
+
+
+            <!-- DISCIPLINAS -->
+            <section class="section" id="disciplinas">
+
+                <div class="section-header">
+                    <h2>★ Disciplinas em Destaque</h2>
+                    <a href="#materiais">Ver todas →</a>
+                </div>
+
+                <div class="subjects">
+
+                    <button class="subject-card" data-subject="Ciências Naturais">
+                        <span>⚗</span>
+                        <h3>Ciências<br>Naturais</h3>
+                    </button>
+
+                    <button class="subject-card" data-subject="Física">
+                        <span>⚛</span>
+                        <h3>Física</h3>
+                    </button>
+
+                    <button class="subject-card" data-subject="Química">
+                        <span>⚗</span>
+                        <h3>Química</h3>
+                    </button>
+
+                    <button class="subject-card" data-subject="Biologia">
+                        <span>🍃</span>
+                        <h3>Biologia</h3>
+                    </button>
+
+                    <button class="subject-card" data-subject="Estágios">
+                        <span>▤</span>
+                        <h3>Estágios</h3>
+                    </button>
+
+                    <button class="subject-card" data-subject="Seminários">
+                        <span>▣</span>
+                        <h3>Seminários</h3>
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- MATERIAIS -->
+            <section class="content-grid" id="materiais">
+
+                <div class="materials-box" id="meus-materiais">
+
+                    <div class="section-header">
+                        <h2>⚡ Materiais Recentes</h2>
+                        <button id="showAll">Ver todos →</button>
+                    </div>
+
+                    <div id="materialsList"></div>
+
+                    <p id="emptyMessage" class="empty-message">
+                        Nenhum material encontrado.
+                    </p>
+
+                </div>
+
+
+                <!-- DESTAQUES -->
+                <div class="highlights">
+
+                    <h2>🏆 Destaques</h2>
+
+                    <div class="highlight-content">
+
+                        <div class="highlight-message">
+                            <span>💡</span>
+                            <p>
+                                Organize seus <strong>estudos</strong>
+                                e alcance seus <strong>objetivos!</strong>
+                            </p>
+                        </div>
+
+                        <div class="highlight-icon">
+                            🎓
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ADICIONAR MATERIAL -->
+            <section class="add-section" id="adicionar">
+
+                <div class="section-header">
+                    <h2>＋ Adicionar novo material</h2>
+                </div>
+
+                <form id="materialForm">
+
+                    <input type="text" id="materialName"
+                        placeholder="Nome do material" required>
+
+                    <select id="materialSubject" required>
+                        <option value="">Selecione a disciplina</option>
+                        <option>Ciências Naturais</option>
+                        <option>Física</option>
+                        <option>Química</option>
+                        <option>Biologia</option>
+                        <option>Estágios</option>
+                        <option>Seminários</option>
+                    </select>
+
+                    <select id="materialType" required>
+                        <option value="">Tipo de material</option>
+                        <option>Resumo</option>
+                        <option>PDF</option>
+                        <option>Apresentação</option>
+                        <option>Exercício</option>
+                        <option>Artigo</option>
+                        <option>Outro</option>
+                    </select>
+
+                    <input type="url" id="materialLink"
+    placeholder="Link do material (opcional)">
+
+<label for="materialFile">Ou selecione um arquivo:</label>
+
+<input type="file" id="materialFile"
+    accept=".pdf,.doc,.docx,.ppt,.pptx,.txt">
+
+<button type="submit">Adicionar material +</button>
+
+                </form>
+
+            </section>
+
+
+            <!-- SOBRE -->
+           <footer id="sobre">
+    <p>EstudaSemia © 2026</p>
+    <p>Conhecimento que conecta, aprendizado que transforma.</p>
+</footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
