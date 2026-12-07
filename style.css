@@ -537,45 +537,110 @@ body.light #materialForm select {
 
 @media (max-width: 750px) {
 
-    .sidebar {
-        position: relative;
-        width: 100%;
-        min-height: auto;
-    }
-
     .container {
         flex-direction: column;
     }
 
+    /* MENU */
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+        padding: 15px 12px;
+    }
+
     .logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
         padding-bottom: 15px;
     }
 
+    .logo-icon {
+        font-size: 40px;
+    }
+
+    .logo h2 {
+        font-size: 22px;
+    }
+
     .menu {
-        flex-direction: row;
-        flex-wrap: wrap;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        margin-top: 15px;
     }
 
     .menu-item {
+        justify-content: center;
+        flex-direction: column;
+        gap: 5px;
+        text-align: center;
         font-size: 12px;
-        padding: 10px;
+        padding: 12px 5px;
+    }
+
+    .menu-item span {
+        font-size: 21px;
     }
 
     .sidebar-footer {
         display: none;
     }
 
+    /* CONTEÚDO */
+
     .main-content {
         margin-left: 0;
         width: 100%;
     }
 
+    /* PESQUISA */
+
     .topbar {
-        padding: 15px;
+        height: auto;
+        padding: 12px;
+        gap: 10px;
     }
 
+    .search-box {
+        width: auto;
+        flex: 1;
+        min-width: 0;
+        padding: 12px;
+        gap: 8px;
+    }
+
+    .search-box span {
+        font-size: 22px;
+    }
+
+    .search-box input {
+        min-width: 0;
+        font-size: 13px;
+    }
+
+    .top-actions {
+        gap: 7px;
+    }
+
+    .top-actions button {
+        font-size: 18px;
+        padding: 7px;
+    }
+
+    .profile {
+        width: 35px;
+        height: 35px;
+    }
+
+    /* BANNER */
+
     .hero {
-        padding: 30px 20px;
+        min-height: auto;
+        padding: 35px 22px;
     }
 
     .hero-image {
@@ -586,6 +651,12 @@ body.light #materialForm select {
         font-size: 29px;
     }
 
+    .hero p {
+        font-size: 15px;
+    }
+
+    /* DISCIPLINAS */
+
     .section {
         padding: 25px 15px;
     }
@@ -594,6 +665,8 @@ body.light #materialForm select {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    /* MATERIAIS */
+
     .content-grid {
         grid-template-columns: 1fr;
         padding: 0 15px 25px;
@@ -601,10 +674,14 @@ body.light #materialForm select {
 
     .add-section {
         margin: 0 15px 25px;
+        padding: 18px;
     }
 
     #materialForm {
         grid-template-columns: 1fr;
     }
 
+    footer {
+        padding: 22px 15px;
+    }
 }
