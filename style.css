@@ -685,3 +685,41 @@ body.light #materialForm select {
         padding: 22px 15px;
     }
 }
+
+/* AJUSTES DO FORMULÁRIO NO CELULAR */
+
+@media (max-width: 750px) {
+
+    .add-section {
+        padding: 20px 15px;
+        margin: 0 15px 25px;
+    }
+
+    #materialForm {
+        width: 100%;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #materialForm input,
+    #materialForm select,
+    #materialForm button {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    #materialForm input[type="file"] {
+        font-size: 13px;
+        padding: 12px 8px;
+    }
+
+    #materialForm input[type="file"]::file-selector-button {
+        font-size: 13px;
+        padding: 8px;
+        margin-right: 6px;
+    }
+
+    .add-section h2 {
+        font-size: 23px;
+    }
+}
