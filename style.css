@@ -723,3 +723,23 @@ body.light #materialForm select {
         font-size: 23px;
     }
 }
+@media (max-width: 750px) {
+    .add-section {
+        width: auto;
+        min-width: 0;
+        overflow: hidden;
+    }
+
+    #materialForm,
+    #materialForm > * {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    #materialForm input[type="file"] {
+        display: block;
+        overflow: hidden;
+        font-size: 12px;
+    }
+}
