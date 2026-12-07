@@ -99,17 +99,26 @@ function salvarMaterial(material) {
 
     return new Promise((resolve, reject) => {
 
+        if (!db) {
+            reject(new Error("Banco de dados não está disponível."));
+            return;
+        }
+
         const transacao = db.transaction("materiais", "readwrite");
         const armazenamento = transacao.objectStore("materiais");
 
-        const requisicao = armazenamento.add(material);
+        armazenamento.add(material);
 
-        requisicao.onsuccess = function () {
+        transacao.oncomplete = function () {
             resolve();
         };
 
-        requisicao.onerror = function () {
-            reject();
+        transacao.onerror = function () {
+            reject(transacao.error);
+        };
+
+        transacao.onabort = function () {
+            reject(transacao.error);
         };
 
     });
