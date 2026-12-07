@@ -743,3 +743,27 @@ body.light #materialForm select {
         font-size: 12px;
     }
 }
+@media (max-width: 750px) {
+
+    #materialForm input[type="file"] {
+        background: #0b172c;
+        color: #cbdafa;
+        border: 1px solid #344b6c;
+        border-radius: 10px;
+    }
+
+    #materialForm input[type="file"]::file-selector-button {
+        background: #438ff0;
+        color: #06152b;
+        border: none;
+        border-radius: 8px;
+        padding: 10px 12px;
+        font-family: inherit;
+        font-weight: 600;
+        margin-right: 8px;
+    }
+
+    #materialForm input[type="file"]::file-selector-button:hover {
+        background: #77b3ff;
+    }
+}
